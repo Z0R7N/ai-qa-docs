@@ -74,8 +74,8 @@
 
 | ID | Название | Предусловия | Шаги | Ожидаемый результат |
 |---|---|---|---|---|
-| TC-AUTH-01 | Вход с валидными учётными данными | Открыта страница `https://www.saucedemo.com` | 1. Ввести `standard_user` в поле Username<br>2. Ввести `secret_sauce` в поле Password<br>3. Нажать кнопку Login | Пользователь перенаправлен на `/inventory.html`. Отображается заголовок «Products». |
-| TC-AUTH-02 | Вход с заблокированным пользователем | Открыта страница входа | 1. Ввести `locked_out_user`<br>2. Ввести `secret_sauce`<br>3. Нажать Login | Отображается баннер ошибки: «Epic sadface: Sorry, this user has been locked out.». Пользователь остаётся на странице входа. |
+| TC-AUTH-01 | Вход с валидными учётными данными | Открыта страница `https://www.saucedemo.com` | 1. Ввести `standard_user` в поле Username<br>2. Ввести `secret_sauce` в поле Password<br>3. Нажать кнопку Login | Пользователь перенаправлен на `/inventory.html`. Отображается заголовок «Products». ✅ |
+| TC-AUTH-02 | Вход с заблокированным пользователем | Открыта страница входа | 1. Ввести `locked_out_user`<br>2. Ввести `secret_sauce`<br>3. Нажать Login | Отображается баннер ошибки: «Epic sadface: Sorry, this user has been locked out.». Пользователь остаётся на странице входа. ✅ |
 
 ### Модуль: Каталог
 
